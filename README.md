@@ -16,12 +16,3 @@
 - **Sprint 3:** Inclusão de **Insertion Sort** e **Selection Sort** (o grupo pode escolher qual comparar), instrumentação para **tempo** (via `clock()`) e **contadores de operações** (comparações e atribuições).
 
 O programa pedirá os dispositivos, energia disponível, e permitirá escolher o algoritmo adicional (Insertion ou Selection) para comparar com o Bubble Sort. Ao final, imprime os **relatórios** de decisão e uma **tabela comparativa** (tempo, comparações, atribuições).
-
-## Como executar (benchmark automático)
-Gera N dispositivos aleatórios e mede Bubble x (Insertion/Selection):
-```bash
-# Bubble x Insertion com 10.000 elementos
-./sprint3 --bench 10000 --alg insertion
-
-# Bubble x Selection com 10.000 elementos
-./sprint3 --bench 10000 --alg selection
